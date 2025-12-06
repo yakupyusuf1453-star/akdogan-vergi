@@ -1,0 +1,17 @@
+{
+  "kdv": 0.20,
+  "gelir_vergisi_oran": 0.20,
+  "gecici_vergi_oran": 0.20,
+  "stopaj_oran": 0.05,
+  "damga_vergisi_oran": 0.00948,
+
+  "vergi_dilimleri": [
+    { "limit": 1100000, "oran": 0.15 },
+    { "limit": 2300000, "oran": 0.20 },
+    { "limit": 5800000, "oran": 0.27 },
+    { "limit": 22000000, "oran": 0.35 },
+    { "limit": -1, "oran": 0.40 }
+  ],
+
+  "bagkur_aylik": 7000
+}
